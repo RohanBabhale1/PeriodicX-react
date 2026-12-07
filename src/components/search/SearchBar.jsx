@@ -29,7 +29,7 @@ const SearchBar = memo(function SearchBar({ resultCount }) {
         .search-bar { width: 100%; max-width: 480px; }
         .search-bar__inner { position: relative; display: flex; align-items: center; }
         .search-bar__icon { position: absolute; left: 12px; color: var(--text-muted); pointer-events: none; display: flex; align-items: center; }
-        .search-bar__input { width: 100%; height: 42px; padding: 0 100px 0 40px; background: var(--bg-input); border: 1px solid var(--border-medium); border-radius: var(--radius-md); color: var(--text-primary); font-size: 0.875rem; transition: all var(--transition-fast); outline: none; }
+        .search-bar__input[type='search'] { width: 100%; height: 42px; padding: 0 100px 0 40px; background: var(--bg-input); border: 1px solid var(--border-medium); border-radius: var(--radius-md); color: var(--text-primary); font-size: 0.875rem; transition: all var(--transition-fast); outline: none; }
         .search-bar__input::placeholder { color: var(--text-muted); }
         .search-bar__input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-glow); background: var(--bg-secondary); }
         .search-bar__input::-webkit-search-cancel-button { display: none; }

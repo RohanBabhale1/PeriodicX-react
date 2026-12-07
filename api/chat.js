@@ -4,7 +4,7 @@ import { createRequire } from "module";
 const GROQ_MODEL = process.env.GROQ_MODEL ?? "openai/gpt-oss-120b";
 
 const require = createRequire(import.meta.url);
-const ELEMENTS = require("../src/data/elements.json");
+const ELEMENTS = require("../../src/data/elements.json");
 
 // ── Quota constants (Groq free tier) ──────────────────────────────────────────
 const QUOTA = {
